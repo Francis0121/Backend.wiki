@@ -1,0 +1,1 @@
+Why web.xml exist at operate tomcat server ?
