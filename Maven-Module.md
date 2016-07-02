@@ -53,5 +53,13 @@
 - 하나의 프로젝트를 여러 모듈로 분리할 경우 각 모듈 사이에 의존 관계가 발생한다.
 - Framwork에 Rest-api가 의존함으로 Rest-api 프로젝트에 framework Dependency를 연결한다.
 
+```xml
+<!-- PPanya Framework-->
+<dependency>
+    <groupId>me.ppanya.wiki</groupId>
+    <artifactId>framework</artifactId>
+    <version>1.0.0</version>
+</dependency>
+```
 
 
